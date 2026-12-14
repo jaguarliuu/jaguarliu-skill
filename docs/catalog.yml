@@ -1,0 +1,7 @@
+# 可选的主页文案。以 SKILL.md 的 name 为键，链接相对于技能目录。
+cinematic-forge:
+  category: 游戏开发
+  intro: 用 Unreal Engine 5 搭建可玩关卡、制作过场镜头，排查材质、灯光与卡顿问题。可以先用截图做画面评审，也可以接入编辑器，对比同一机位修改前后的画面。
+  example: 用 `$cinematic-forge` 看看这张 UE5 车站截图。为什么金属车门看起来像塑料？保留原配色和构图，设计一组只改粗糙度的对比测试。
+  links:
+    临海车站案例: references/14-station-slice.md

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 244" width="1200" height="244" role="img" aria-labelledby="title">
+  <title id="title">Jaguarliu Skills</title>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.1" fill="#9aadc9" opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#111924"/>
+      <stop offset=".48" stop-color="#111924" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#111924" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="top" x2=".9" y2=".8">
+      <stop stop-color="#ffe0a0"/>
+      <stop offset="1" stop-color="#ff9156"/>
+    </linearGradient>
+    <path id="tile" d="M-135 -5 -17 -58 Q0 -66 17 -58 L135 -5 Q146 0 135 5 L17 58 Q0 66 -17 58 L-135 5 Q-146 0 -135 -5Z"/>
+    <path id="cross" d="M-7 0h14M0 -7v14"/>
+  </defs>
+
+  <rect width="1200" height="244" rx="18" fill="#162334"/>
+  <rect width="1200" height="244" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="244" rx="18" fill="url(#fade)"/>
+  <g stroke="#89accc" stroke-width="1.5" fill="none" opacity=".7">
+    <use href="#cross" x="708" y="60"/>
+    <use href="#cross" x="708" y="180"/>
+    <use href="#cross" x="1140" y="60"/>
+    <use href="#cross" x="1140" y="180"/>
+    <path d="M708 60 924 157 1140 60M708 180 924 83 1140 180" stroke-dasharray="4 7"/>
+  </g>
+  <g transform="translate(924 82)" stroke-width="2">
+    <use href="#tile" y="87" fill="#294d84" stroke="#486ca1"/>
+    <use href="#tile" y="80" fill="#4579c2" stroke="#8cbcff"/>
+    <use href="#tile" y="47" fill="#187a80" stroke="#286f79"/>
+    <use href="#tile" y="40" fill="#59cabe" stroke="#9cf7e0"/>
+    <use href="#tile" y="7" fill="#ba512f" stroke="#e56e46"/>
+    <use href="#tile" fill="url(#top)" stroke="#ffdaa5"/>
+    <path d="M-47 -11 -5 8 -44 25M-1 -10 35 -26" stroke="#19283b" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g transform="translate(58 0)">
+    <path d="M0 60h24m-24 8h17m-17 8h10" fill="none" stroke="#ffab6e" stroke-width="4"/>
+    <text x="42" y="76" font-family="Menlo,Consolas,monospace" font-size="22" letter-spacing="4" fill="#b2c6dc">AGENT TOOLKIT</text>
+    <text x="-3" y="172" font-family="Arial,Helvetica,sans-serif" font-size="84" font-weight="700" letter-spacing="-3" fill="#f6f8fb">Jaguarliu Skills<tspan fill="#ffac70">.</tspan></text>
+  </g>
+</svg>

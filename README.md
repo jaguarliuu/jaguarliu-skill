@@ -1,32 +1,102 @@
-# Jaguarliu Skills
+# ![Jaguarliu Skills](docs/header.svg)
 
-我的个人 AI Skill 合集。每个 skill 在 `skills/` 下独立维护，可以按需安装和更新。
+<p align="center">
+  面向 Codex 和 Claude Code 的中文技能库
+</p>
 
-## 目录
+<p align="center">
+  <a href="#技能目录">技能目录</a>　·　
+  <a href="#安装指南">安装指南</a>　·　
+  <a href="#检查与更新">检查与更新</a>
+</p>
 
-| Skill | 领域 | 用途 | 版本 |
-| --- | --- | --- | --- |
-| [Cinematic Forge](skills/cinematic-forge/) | Unreal Engine 5 | 可玩关卡搭建、材质与灯光、环境美术、电影镜头、性能分析和打包排错 | [2.0.0](skills/cinematic-forge/SKILL.md) |
+## 技能目录
 
-## 使用单个 skill
+先安装 [Node.js](https://nodejs.org/) 和 [Git](https://git-scm.com/)。在项目根目录运行技能下方的命令，按提示选择 Agent 和安装范围。
 
-打开上表中的目录，查看对应说明与运行条件。安装时将所选 skill 的整个文件夹复制到宿主的技能目录，保留 `SKILL.md`、脚本、资料和模板的相对路径。
+<!-- catalog:start -->
 
-例如，使用 Codex 时可以将 [Cinematic Forge](skills/cinematic-forge/README.md) 放到 `~/.codex/skills/cinematic-forge/`。重新加载后，试着输入下面的请求。
+<a name="skill-cinematic-forge"></a>
 
-> 用 $cinematic-forge 评审这个 UE5 车站场景。先检查玩家动线，再分析玻璃反射和列车进站时的卡顿。只读分析，列出还需要哪些证据。
+### [Cinematic Forge](skills/cinematic-forge/)　`游戏开发` `v2.0.0`
 
-## 仓库布局
+用 Unreal Engine 5 搭建可玩关卡、制作过场镜头，排查材质、灯光与卡顿问题。可以先用截图做画面评审，也可以接入编辑器，对比同一机位修改前后的画面。
 
-```text
-skills/
-└── cinematic-forge/
-    ├── SKILL.md
-    ├── README.md
-    ├── agents/
-    ├── assets/
-    ├── references/
-    └── scripts/
+[使用指南](skills/cinematic-forge/README.md)　·　[技能说明](skills/cinematic-forge/SKILL.md)　·　[临海车站案例](skills/cinematic-forge/references/14-station-slice.md)
+
+```bash
+npx skills add jaguarliuu/jaguarliu-skill --skill cinematic-forge
 ```
 
-新增 skill 时，在 `skills/` 下建立与 skill 名称一致的同级文件夹，并在上表添加一行。每个 skill 自己记录版本、依赖和使用说明。
+<details>
+<summary>一键安装到 Codex 或 Claude Code</summary>
+
+以下命令跳过安装确认，只安装到当前项目。请先阅读技能说明。
+
+**Codex**
+
+```bash
+npx -y skills add jaguarliuu/jaguarliu-skill --skill cinematic-forge -a codex -y
+```
+
+**Claude Code**
+
+```bash
+npx -y skills add jaguarliuu/jaguarliu-skill --skill cinematic-forge -a claude-code -y
+```
+
+</details>
+
+> **试一试**　用 `$cinematic-forge` 看看这张 UE5 车站截图。为什么金属车门看起来像塑料？保留原配色和构图，设计一组只改粗糙度的对比测试。
+
+<!-- catalog:end -->
+
+## 安装指南
+
+**从完整目录中选择技能**
+
+```bash
+npx skills add jaguarliuu/jaguarliu-skill
+```
+
+**仅查看技能名称和简介**
+
+```bash
+npx skills add jaguarliuu/jaguarliu-skill --list
+```
+
+| 安装选项 | 追加参数 |
+| --- | --- |
+| 指定 Codex | `-a codex` |
+| 指定 Claude Code | `-a claude-code` |
+| 全局安装 | `-g` |
+
+<details>
+<summary>GitHub 连接超时怎么办？</summary>
+
+如果已配置 GitHub SSH，可改用 SSH 地址，技能选择方式相同。
+
+```bash
+npx skills add git@github.com:jaguarliuu/jaguarliu-skill.git
+```
+
+</details>
+
+## 检查与更新
+
+| 操作 | 命令 |
+| --- | --- |
+| 查看项目技能 | `npx skills list` |
+| 查看全局技能 | `npx skills list -g` |
+| 检查可用更新 | `npx skills check` |
+| 更新已安装的技能 | `npx skills update` |
+
+---
+
+[返回目录](#技能目录) · [源码](skills/) · [CLI 文档](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) · [反馈问题](https://github.com/jaguarliuu/jaguarliu-skill/issues)
+
+<!--
+维护目录时运行 uv run scripts/update_readme.py，或在已安装 PyYAML 的环境中运行 python3 scripts/update_readme.py。
+脚本读取 skills/*/SKILL.md 和可选的 agents/openai.yaml。自定义分类、简介、链接与示例见 docs/catalog.yml。
+可追加 --check 检查目录是否最新。手写内容保留在 catalog 标记之外。
+-->
