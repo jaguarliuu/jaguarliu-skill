@@ -1,0 +1,13 @@
+{
+  "version": "2.0.0",
+  "note": "Art-direction presets only. Values are semantic, not Unreal properties or shader inputs. Adapt to scene evidence and user intent.",
+  "presets": [
+    {"id":"lived-in-futurism","name":"生活化未来主义","palette":"低至中饱和，保留项目品牌和工业强调色","lighting":"有动机的环境光与实用灯","surface":"多尺度粗糙度、微倒角、少量接触痕迹","weathering":"轻度且局部，按环境与维护决定","camera":"叙事优先，环境层次与前景视差","avoid":"废土化、统一做旧、过量尘粒"},
+    {"id":"coastal-retrofuture","name":"滨海复古未来","palette":"米白、深青绿、暖橙强调；以已有设计为准","lighting":"晨昏低角度太阳与局部海雾","surface":"涂漆金属、玻璃、混凝土、橡胶分层","weathering":"接缝盐雾与低部粉尘，触屏擦痕","camera":"中广角环境建立，正常焦段人物与交通细节","avoid":"远景全灰、腐蚀过度、统一镜面"},
+    {"id":"clean-future","name":"洁净未来","palette":"中性明亮，少量品牌强调色","lighting":"大型柔和光源、受控高光","surface":"细微粗糙度差、精密装配","weathering":"极轻微接触痕迹，可完全无可见污损","camera":"清晰稳定的空间与功能表达","avoid":"强行做旧、过曝白材质"},
+    {"id":"industrial-noir","name":"工业黑色电影","palette":"克制的低饱和工业色，局部暖光","lighting":"有方向的实用光与阴影，保留暗部信息","surface":"加工纹理、连接结构、维护批次差异","weathering":"按使用频率布置油污与磨损","camera":"克制构图、局部遮挡、动机运镜","avoid":"全黑、过度雾、滥用荷兰角"},
+    {"id":"rainy-urban","name":"雨夜城市","palette":"湿冷环境与有动机的局部暖色","lighting":"路灯、商铺与雨后反射","surface":"不均匀水膜、局部积水","weathering":"排水路径、潮湿痕迹与维修","camera":"层次前景、空间追踪、运动稳定","avoid":"全场镜面、全屏霓虹"},
+    {"id":"natural-documentary","name":"自然纪实","palette":"自然色彩、保留光照变化","lighting":"天空与太阳、自然反射","surface":"土壤、石、植物、纤维的真实尺度","weathering":"由气候与生长规律决定","camera":"观察式机位、克制运动","avoid":"过度饱和、复制纹理、人工戏剧化全局布光"},
+    {"id":"stylized-animation","name":"风格化动画","palette":"遵循指定美术风格，可高饱和","lighting":"叙事和形体可读性优先","surface":"有意简化、材质差异清楚","weathering":"仅在叙事有益时加入低频痕迹","camera":"清晰构图、动作节奏","avoid":"强制照片级写实、过度细节和胶片效果"}
+  ]
+}
