@@ -5,3 +5,10 @@ cinematic-forge:
   example: 用 `$cinematic-forge` 看看这张 UE5 车站截图。为什么金属车门看起来像塑料？保留原配色和构图，设计一组只改粗糙度的对比测试。
   links:
     临海车站案例: references/14-station-slice.md
+
+doubao-voice:
+  category: 音频制作
+  intro: 用豆包语音制作单人旁白和双人播客。可以先把新闻整理成对谈稿和分镜，再按角色分段配音，拼接 WAV 并对齐字幕和时间轴。离线试跑无需密钥，实际配音需自备火山引擎 API Key，可能产生费用。
+  example: 用 `$doubao-voice` 把这篇新闻改成两分钟的双人对谈，给两位主持人标注重音和停顿，再配一份分镜表。先出稿，不调用语音服务。
+  links:
+    播客流程: references/podcast.md

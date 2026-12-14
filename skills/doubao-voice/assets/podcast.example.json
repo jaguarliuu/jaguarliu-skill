@@ -1,0 +1,11 @@
+{
+  "title": "播客结构示例（不是新闻成稿）",
+  "roles": {
+    "主持A": {"speaker": "", "direction": "语气清晰、从容，负责梳理事实。"},
+    "主持B": {"speaker": "", "direction": "语气好奇、自然，负责具体追问。"}
+  },
+  "turns": [
+    {"role": "主持A", "text": "今天我们讨论，怎样判断一次模型更新是否值得关注。", "gap_after_ms": 180, "shot_ids": ["S01"], "source_ids": []},
+    {"role": "主持B", "text": "先看它解决了什么问题，再看证据是否支持这个结论。", "gap_after_ms": 180, "shot_ids": ["S02"], "source_ids": []}
+  ]
+}
